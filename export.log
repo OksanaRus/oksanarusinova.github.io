@@ -1,177 +1,181 @@
-[05:44:34] [info] Source   : [4mhttps://oksanarusinova.framer.website/[24m
-[05:44:34] [info] Output   : [38;2;250;178;131m/Users/oksanarusinova/Desktop/framer-november-export[39m
-[05:44:34] [info] Platform : [38;2;250;178;131mFramer[39m
-[05:44:34] [info] DPR      : [38;2;250;178;131m1[39m
-[05:44:34] [info] Subpages : [38;2;127;216;143menabled[39m
-[05:44:34] [log] Output directory structure created
-[05:44:34] [log] Fetching SSR HTML from https://oksanarusinova.framer.website/
-[05:44:36] [ok] SSR HTML fetched (180.9 KB)
-[05:44:36] [log] Launching headless Chromium...
-[05:44:37] [ok] Chromium launched
-[05:44:37] [log] Stealth hardening applied (Chrome 148.0.7778.97)
-[05:44:37] [log] Viewport set to 1440x900 at 1x DPR
-[05:44:37] [log] Blocking 8 tracking domains:
-[05:44:37] [log]   - sentry.io
-[05:44:37] [log]   - www.googletagmanager.com
-[05:44:37] [log]   - connect.facebook.net
-[05:44:37] [log]   - stats.g.doubleclick.net
-[05:44:37] [log]   - google-analytics.com
-[05:44:37] [log]   - events.framer.com
-[05:44:37] [log]   - api.framer.com
-[05:44:37] [log]   - collect.frameranalytics.com
-[05:44:37] [log] Network interception enabled
-[05:44:37] [info] Navigating to https://oksanarusinova.framer.website/
-[05:44:38] [ok] Document loaded; waiting for page content and resources
-[05:44:38] [log] Intercepted 0 resources, blocked 0 tracking requests, skipped 0 platform assets
-[05:44:38] [log] Checking DOM-based platform detection...
-[05:44:39] [log] Hydration content found: #main
-[05:44:48] [log] Waiting for font layout and response bodies
-[05:44:48] [log] Resources settled
-[05:44:48] [log] Captured HTML and CSSOM (187.5 KB)
-[05:44:48] [ok] Captured 36 network resources total
-[05:44:48] [log]   CSS: 0 | JS: 23 | Images: 7 | Fonts: 6
-[05:44:48] [log] Scanning page for internal links...
-[05:44:48] [log] Found 5 sub-page links on the home page
-[05:44:48] [log]   Navigating to sub-page: https://oksanarusinova.framer.website/portfolio
-[05:44:49] [log] Hydration content found: #main
-[05:44:53] [log] Waiting for font layout and response bodies
-[05:44:53] [log] Resources settled
-[05:44:53] [log]   Sub-page fetched: 214.6 KB
-[05:44:53] [log]   Saved: subpages/portfolio.html
-[05:44:53] [log]   Discovered 2 new link(s) on portfolio
-[05:44:53] [log]   Navigating to sub-page: https://oksanarusinova.framer.website/ru/home
-[05:44:54] [log] Hydration content found: #main
-[05:44:59] [log] Waiting for font layout and response bodies
-[05:44:59] [log] Resources settled
-[05:44:59] [log]   Sub-page fetched: 187.2 KB
-[05:44:59] [log]   Saved: subpages/ru_home.html
-[05:44:59] [log]   Discovered 1 new link(s) on ru_home
-[05:44:59] [log]   Navigating to sub-page: https://oksanarusinova.framer.website/portfolio/enrollments
-[05:45:00] [log] Hydration content found: #main
-[05:45:04] [log] Waiting for font layout and response bodies
-[05:45:04] [log] Resources settled
-[05:45:04] [log]   Sub-page fetched: 112.9 KB
-[05:45:04] [log]   Saved: subpages/portfolio_enrollments.html
-[05:45:04] [log]   Navigating to sub-page: https://oksanarusinova.framer.website/portfolio/mappingtool
-[05:45:07] [log] Hydration content found: #main
-[05:45:17] [log] Network idle timeout reached (continuing anyway)
-[05:45:17] [log] Waiting for font layout and response bodies
-[05:45:17] [log] Resources settled
-[05:45:17] [log]   Sub-page fetched: 113.8 KB
-[05:45:17] [log]   Saved: subpages/portfolio_mappingtool.html
-[05:45:17] [log]   Navigating to sub-page: https://oksanarusinova.framer.website/portfolio/connecthub
-[05:45:18] [log] Hydration content found: #main
-[05:45:28] [log] Network idle timeout reached (continuing anyway)
-[05:45:28] [log] Waiting for font layout and response bodies
-[05:45:28] [log] Resources settled
-[05:45:29] [log]   Sub-page fetched: 117.0 KB
-[05:45:29] [log]   Saved: subpages/portfolio_connecthub.html
-[05:45:29] [log]   Navigating to sub-page: https://oksanarusinova.framer.website/portfolio/rts
-[05:45:29] [log] Hydration content found: #main
-[05:45:40] [log] Network idle timeout reached (continuing anyway)
-[05:45:40] [log] Waiting for font layout and response bodies
-[05:45:40] [log] Resources settled
-[05:45:40] [log]   Sub-page fetched: 107.5 KB
-[05:45:40] [log]   Saved: subpages/portfolio_rts.html
-[05:45:40] [log]   Navigating to sub-page: https://oksanarusinova.framer.website/portfolio/dfd
-[05:45:41] [log] Hydration content found: #main
-[05:45:51] [log] Network idle timeout reached (continuing anyway)
-[05:45:51] [log] Waiting for font layout and response bodies
-[05:45:51] [log] Resources settled
-[05:45:51] [log]   Sub-page fetched: 108.6 KB
-[05:45:51] [log]   Saved: subpages/portfolio_dfd.html
-[05:45:51] [log]   Navigating to sub-page: https://oksanarusinova.framer.website/ru/portfolio-2
-[05:45:53] [log] Hydration content found: #main
-[05:46:03] [log] Network idle timeout reached (continuing anyway)
-[05:46:03] [log] Waiting for font layout and response bodies
-[05:46:03] [log] Resources settled
-[05:46:03] [log]   Sub-page fetched: 241.0 KB
-[05:46:03] [log]   Saved: subpages/ru_portfolio-2.html
-[05:46:03] [log]   Discovered 5 new link(s) on ru_portfolio-2
-[05:46:03] [log]   Navigating to sub-page: https://oksanarusinova.framer.website/ru/portfolio-2/enrollments
-[05:46:05] [log] Hydration content found: #main
-[05:46:17] [log] Network idle timeout reached (continuing anyway)
-[05:46:17] [log] Waiting for font layout and response bodies
-[05:46:27] [log] Response body timeout; remaining assets will use the downloader
-[05:46:27] [log] Resources settled
-[05:46:37] [log] Response body timeout; remaining assets will use the downloader
-[05:46:37] [log]   Sub-page fetched: 240.1 KB
-[05:46:37] [log]   Saved: subpages/ru_portfolio-2_enrollments.html
-[05:46:37] [log]   Navigating to sub-page: https://oksanarusinova.framer.website/ru/portfolio-2/mappingtool
-[05:46:39] [log] Hydration content found: #main
-[05:46:51] [log] Network idle timeout reached (continuing anyway)
-[05:46:51] [log] Waiting for font layout and response bodies
-[05:47:01] [log] Response body timeout; remaining assets will use the downloader
-[05:47:01] [log] Resources settled
-[05:47:11] [log] Response body timeout; remaining assets will use the downloader
-[05:47:11] [log]   Sub-page fetched: 218.7 KB
-[05:47:11] [log]   Saved: subpages/ru_portfolio-2_mappingtool.html
-[05:47:11] [log]   Discovered 1 new link(s) on ru_portfolio-2_mappingtool
-[05:47:11] [log]   Navigating to sub-page: https://oksanarusinova.framer.website/ru/portfolio-2/rts
-[05:47:12] [log] Hydration content found: #main
-[05:47:23] [log] Network idle timeout reached (continuing anyway)
-[05:47:23] [log] Waiting for font layout and response bodies
-[05:47:33] [log] Response body timeout; remaining assets will use the downloader
-[05:47:33] [log] Resources settled
-[05:47:43] [log] Response body timeout; remaining assets will use the downloader
-[05:47:43] [log]   Sub-page fetched: 215.3 KB
-[05:47:43] [log]   Saved: subpages/ru_portfolio-2_rts.html
-[05:47:43] [log]   Navigating to sub-page: https://oksanarusinova.framer.website/ru/portfolio-2/connecthub
-[05:47:45] [log] Hydration content found: #main
-[05:47:56] [log] Network idle timeout reached (continuing anyway)
-[05:47:56] [log] Waiting for font layout and response bodies
-[05:48:06] [log] Response body timeout; remaining assets will use the downloader
-[05:48:06] [log] Resources settled
-[05:48:16] [log] Response body timeout; remaining assets will use the downloader
-[05:48:17] [log]   Sub-page fetched: 221.4 KB
-[05:48:17] [log]   Saved: subpages/ru_portfolio-2_connecthub.html
-[05:48:17] [log]   Navigating to sub-page: https://oksanarusinova.framer.website/ru/portfolio-2/dfd
-[05:48:18] [log] Hydration content found: #main
-[05:48:29] [log] Network idle timeout reached (continuing anyway)
-[05:48:29] [log] Waiting for font layout and response bodies
-[05:48:39] [log] Response body timeout; remaining assets will use the downloader
-[05:48:39] [log] Resources settled
-[05:48:49] [log] Response body timeout; remaining assets will use the downloader
-[05:48:49] [log]   Sub-page fetched: 196.9 KB
-[05:48:49] [log]   Saved: subpages/ru_portfolio-2_dfd.html
-[05:48:49] [log]   Discovered 1 new link(s) on ru_portfolio-2_dfd
-[05:48:49] [log]   Navigating to sub-page: https://oksanarusinova.framer.website/old/mappingtool-2
-[05:48:50] [log] Hydration content found: #main
-[05:49:02] [log] Network idle timeout reached (continuing anyway)
-[05:49:02] [log] Waiting for font layout and response bodies
-[05:49:12] [log] Response body timeout; remaining assets will use the downloader
-[05:49:12] [log] Resources settled
-[05:49:22] [log] Response body timeout; remaining assets will use the downloader
-[05:49:22] [log]   Sub-page fetched: 139.4 KB
-[05:49:22] [log]   Saved: subpages/old_mappingtool-2.html
-[05:49:22] [log]   Navigating to sub-page: https://oksanarusinova.framer.website/old/dfd-2
-[05:49:23] [log] Hydration content found: #main
-[05:49:34] [log] Network idle timeout reached (continuing anyway)
-[05:49:34] [log] Waiting for font layout and response bodies
-[05:49:44] [log] Response body timeout; remaining assets will use the downloader
-[05:49:44] [log] Resources settled
-[05:49:54] [log] Response body timeout; remaining assets will use the downloader
-[05:49:54] [log]   Sub-page fetched: 134.7 KB
-[05:49:54] [log]   Saved: subpages/old_dfd-2.html
-[05:49:54] [ok] Sub-pages crawled: 15
-[05:49:55] [log] Browser closed
-[05:49:55] [ok] Queued 151 resource(s) declared in HTML but never requested
-[05:49:55] [log] Starting download of 277 assets and their CSS/HTML dependencies
-[05:51:31] [warn] Download failed: https://framerusercontent.com/images/4hgV6GJDwt9ZETiLnlYoGjbk8Oc.png?width=14342&height=6236 - Asset download timeout
-[05:51:31] [warn] Downloads complete: 276 succeeded, 125 from cache, 1 failed
-[05:51:37] [ok] Lazy-loaded chunks resolved: 10
-[05:51:37] [log] Starting HTML post-processing...
-[05:51:37] [log] HTML size: 187.5 KB
-[05:51:37] [ok] Index HTML pipeline complete
-[05:51:39] [log] Rewrote URLs in 34 JS/CSS files
-[05:51:40] [ok] Sub-pages linked to local assets: 15/15
-[05:51:40] [warn] Rewrite pattern matched nothing: /\(function\(\)\{[\w$]+&&[\w$]+\(\(\)=>\{[\s\S]{0,200}?__framer-badge-container[\s\S]{0,300}?\}\)\}\)\(\)/g
-[05:51:40] [ok] Captured asset URLs rewritten to local paths
-[05:51:49] [ok] Formatted 67/67 JS/MJS files
-[05:51:49] [log] Writing index.html (231.7 KB)...
-[05:51:49] [ok] index.html written
-[05:51:49] [log] serve.js written
-[05:51:49] [log] package.json written for serve.js
-[05:51:49] [warn] 1 asset(s) could not be saved. See export-report.json.
-[05:51:49] [ok] Output build complete
-[05:51:49] [ok] Export complete!
+[09:27:33] [info] Source   : [4mhttps://oksanarusinova.framer.website/[24m
+[09:27:33] [info] Output   : [38;2;250;178;131m/Users/oksanarusinova/Desktop/portfolio-automation/latest-export[39m
+[09:27:33] [info] Platform : [38;2;250;178;131mFramer[39m
+[09:27:33] [info] DPR      : [38;2;250;178;131m1[39m
+[09:27:33] [info] Subpages : [38;2;127;216;143menabled[39m
+[09:27:33] [log] Output directory structure created
+[09:27:33] [log] Fetching SSR HTML from https://oksanarusinova.framer.website/
+[09:27:34] [ok] SSR HTML fetched (181.1 KB)
+[09:27:34] [log] Launching headless Chromium...
+[09:27:38] [ok] Chromium launched
+[09:27:38] [log] Stealth hardening applied (Chrome 148.0.7778.97)
+[09:27:38] [log] Viewport set to 1440x900 at 1x DPR
+[09:27:38] [log] Blocking 8 tracking domains:
+[09:27:38] [log]   - sentry.io
+[09:27:38] [log]   - www.googletagmanager.com
+[09:27:38] [log]   - connect.facebook.net
+[09:27:38] [log]   - stats.g.doubleclick.net
+[09:27:38] [log]   - google-analytics.com
+[09:27:38] [log]   - events.framer.com
+[09:27:38] [log]   - api.framer.com
+[09:27:38] [log]   - collect.frameranalytics.com
+[09:27:38] [log] Network interception enabled
+[09:27:38] [info] Navigating to https://oksanarusinova.framer.website/
+[09:27:39] [ok] Document loaded; waiting for page content and resources
+[09:27:39] [log] Intercepted 0 resources, blocked 0 tracking requests, skipped 0 platform assets
+[09:27:39] [log] Checking DOM-based platform detection...
+[09:27:40] [log] Hydration content found: #main
+[09:27:51] [log] Network idle timeout reached (continuing anyway)
+[09:27:51] [log] Waiting for font layout and response bodies
+[09:27:51] [log] Resources settled
+[09:27:51] [log] Captured HTML and CSSOM (187.8 KB)
+[09:27:51] [ok] Captured 31 network resources total
+[09:27:51] [log]   CSS: 0 | JS: 18 | Images: 7 | Fonts: 6
+[09:27:51] [log] Scanning page for internal links...
+[09:27:51] [log] Found 5 sub-page links on the home page
+[09:27:51] [log]   Navigating to sub-page: https://oksanarusinova.framer.website/portfolio
+[09:27:52] [log] Hydration content found: #main
+[09:28:02] [log] Network idle timeout reached (continuing anyway)
+[09:28:02] [log] Waiting for font layout and response bodies
+[09:28:02] [log] Resources settled
+[09:28:02] [log]   Sub-page fetched: 215.0 KB
+[09:28:02] [log]   Saved: subpages/portfolio.html
+[09:28:02] [log]   Discovered 2 new link(s) on portfolio
+[09:28:02] [log]   Navigating to sub-page: https://oksanarusinova.framer.website/ru/home
+[09:28:03] [log] Hydration content found: #main
+[09:28:14] [log] Network idle timeout reached (continuing anyway)
+[09:28:14] [log] Waiting for font layout and response bodies
+[09:28:14] [log] Resources settled
+[09:28:14] [log]   Sub-page fetched: 187.5 KB
+[09:28:14] [log]   Saved: subpages/ru_home.html
+[09:28:14] [log]   Discovered 1 new link(s) on ru_home
+[09:28:14] [log]   Navigating to sub-page: https://oksanarusinova.framer.website/portfolio/enrollments
+[09:28:16] [log] Hydration content found: #main
+[09:28:26] [log] Network idle timeout reached (continuing anyway)
+[09:28:26] [log] Waiting for font layout and response bodies
+[09:28:26] [log] Resources settled
+[09:28:26] [log]   Sub-page fetched: 116.5 KB
+[09:28:26] [log]   Saved: subpages/portfolio_enrollments.html
+[09:28:26] [log]   Navigating to sub-page: https://oksanarusinova.framer.website/portfolio/mappingtool
+[09:28:27] [log] Hydration content found: #main
+[09:28:37] [log] Network idle timeout reached (continuing anyway)
+[09:28:37] [log] Waiting for font layout and response bodies
+[09:28:37] [log] Resources settled
+[09:28:37] [log]   Sub-page fetched: 117.6 KB
+[09:28:37] [log]   Saved: subpages/portfolio_mappingtool.html
+[09:28:37] [log]   Navigating to sub-page: https://oksanarusinova.framer.website/portfolio/connecthub
+[09:28:39] [log] Hydration content found: #main
+[09:28:49] [log] Network idle timeout reached (continuing anyway)
+[09:28:49] [log] Waiting for font layout and response bodies
+[09:28:49] [log] Resources settled
+[09:28:49] [log]   Sub-page fetched: 117.3 KB
+[09:28:49] [log]   Saved: subpages/portfolio_connecthub.html
+[09:28:49] [log]   Navigating to sub-page: https://oksanarusinova.framer.website/portfolio/rts
+[09:28:51] [log] Hydration content found: #main
+[09:29:01] [log] Network idle timeout reached (continuing anyway)
+[09:29:01] [log] Waiting for font layout and response bodies
+[09:29:01] [log] Resources settled
+[09:29:01] [log]   Sub-page fetched: 111.1 KB
+[09:29:01] [log]   Saved: subpages/portfolio_rts.html
+[09:29:01] [log]   Navigating to sub-page: https://oksanarusinova.framer.website/portfolio/dfd
+[09:29:02] [log] Hydration content found: #main
+[09:29:12] [log] Network idle timeout reached (continuing anyway)
+[09:29:12] [log] Waiting for font layout and response bodies
+[09:29:12] [log] Resources settled
+[09:29:12] [log]   Sub-page fetched: 112.2 KB
+[09:29:12] [log]   Saved: subpages/portfolio_dfd.html
+[09:29:12] [log]   Navigating to sub-page: https://oksanarusinova.framer.website/ru/portfolio-2
+[09:29:14] [log] Hydration content found: #main
+[09:29:24] [log] Network idle timeout reached (continuing anyway)
+[09:29:24] [log] Waiting for font layout and response bodies
+[09:29:24] [log] Resources settled
+[09:29:24] [log]   Sub-page fetched: 237.4 KB
+[09:29:24] [log]   Saved: subpages/ru_portfolio-2.html
+[09:29:24] [log]   Discovered 5 new link(s) on ru_portfolio-2
+[09:29:24] [log]   Navigating to sub-page: https://oksanarusinova.framer.website/ru/portfolio-2/enrollments
+[09:29:25] [log] Hydration content found: #main
+[09:29:38] [log] Network idle timeout reached (continuing anyway)
+[09:29:38] [log] Waiting for font layout and response bodies
+[09:29:48] [log] Response body timeout; remaining assets will use the downloader
+[09:29:48] [log] Resources settled
+[09:29:58] [log] Response body timeout; remaining assets will use the downloader
+[09:29:58] [log]   Sub-page fetched: 238.9 KB
+[09:29:58] [log]   Saved: subpages/ru_portfolio-2_enrollments.html
+[09:29:58] [log]   Navigating to sub-page: https://oksanarusinova.framer.website/ru/portfolio-2/mappingtool
+[09:30:00] [log] Hydration content found: #main
+[09:30:12] [log] Network idle timeout reached (continuing anyway)
+[09:30:12] [log] Waiting for font layout and response bodies
+[09:30:22] [log] Response body timeout; remaining assets will use the downloader
+[09:30:22] [log] Resources settled
+[09:30:32] [log] Response body timeout; remaining assets will use the downloader
+[09:30:32] [log]   Sub-page fetched: 218.4 KB
+[09:30:32] [log]   Saved: subpages/ru_portfolio-2_mappingtool.html
+[09:30:32] [log]   Discovered 1 new link(s) on ru_portfolio-2_mappingtool
+[09:30:32] [log]   Navigating to sub-page: https://oksanarusinova.framer.website/ru/portfolio-2/rts
+[09:30:33] [log] Hydration content found: #main
+[09:30:44] [log] Network idle timeout reached (continuing anyway)
+[09:30:44] [log] Waiting for font layout and response bodies
+[09:30:54] [log] Response body timeout; remaining assets will use the downloader
+[09:30:54] [log] Resources settled
+[09:31:04] [log] Response body timeout; remaining assets will use the downloader
+[09:31:04] [log]   Sub-page fetched: 215.7 KB
+[09:31:04] [log]   Saved: subpages/ru_portfolio-2_rts.html
+[09:31:04] [log]   Navigating to sub-page: https://oksanarusinova.framer.website/ru/portfolio-2/connecthub
+[09:31:05] [log] Hydration content found: #main
+[09:31:17] [log] Network idle timeout reached (continuing anyway)
+[09:31:17] [log] Waiting for font layout and response bodies
+[09:31:27] [log] Response body timeout; remaining assets will use the downloader
+[09:31:27] [log] Resources settled
+[09:31:37] [log] Response body timeout; remaining assets will use the downloader
+[09:31:37] [log]   Sub-page fetched: 221.7 KB
+[09:31:37] [log]   Saved: subpages/ru_portfolio-2_connecthub.html
+[09:31:37] [log]   Navigating to sub-page: https://oksanarusinova.framer.website/ru/portfolio-2/dfd
+[09:31:38] [log] Hydration content found: #main
+[09:31:50] [log] Network idle timeout reached (continuing anyway)
+[09:31:50] [log] Waiting for font layout and response bodies
+[09:32:00] [log] Response body timeout; remaining assets will use the downloader
+[09:32:00] [log] Resources settled
+[09:32:10] [log] Response body timeout; remaining assets will use the downloader
+[09:32:10] [log]   Sub-page fetched: 197.3 KB
+[09:32:10] [log]   Saved: subpages/ru_portfolio-2_dfd.html
+[09:32:10] [log]   Discovered 1 new link(s) on ru_portfolio-2_dfd
+[09:32:10] [log]   Navigating to sub-page: https://oksanarusinova.framer.website/old/mappingtool-2
+[09:32:11] [log] Hydration content found: #main
+[09:32:23] [log] Network idle timeout reached (continuing anyway)
+[09:32:23] [log] Waiting for font layout and response bodies
+[09:32:33] [log] Response body timeout; remaining assets will use the downloader
+[09:32:33] [log] Resources settled
+[09:32:43] [log] Response body timeout; remaining assets will use the downloader
+[09:32:43] [log]   Sub-page fetched: 205.9 KB
+[09:32:43] [log]   Saved: subpages/old_mappingtool-2.html
+[09:32:43] [log]   Navigating to sub-page: https://oksanarusinova.framer.website/old/dfd-2
+[09:32:44] [log] Hydration content found: #main
+[09:32:55] [log] Network idle timeout reached (continuing anyway)
+[09:32:55] [log] Waiting for font layout and response bodies
+[09:33:05] [log] Response body timeout; remaining assets will use the downloader
+[09:33:05] [log] Resources settled
+[09:33:15] [log] Response body timeout; remaining assets will use the downloader
+[09:33:15] [log]   Sub-page fetched: 178.5 KB
+[09:33:15] [log]   Saved: subpages/old_dfd-2.html
+[09:33:15] [ok] Sub-pages crawled: 15
+[09:33:16] [log] Browser closed
+[09:33:16] [ok] Queued 151 resource(s) declared in HTML but never requested
+[09:33:16] [log] Starting download of 275 assets and their CSS/HTML dependencies
+[09:34:52] [warn] Download failed: https://framerusercontent.com/images/4hgV6GJDwt9ZETiLnlYoGjbk8Oc.png?width=14342&height=6236 - Asset download timeout
+[09:34:52] [warn] Downloads complete: 274 succeeded, 123 from cache, 1 failed
+[09:34:55] [ok] Lazy-loaded chunks resolved: 12
+[09:34:55] [log] Starting HTML post-processing...
+[09:34:55] [log] HTML size: 187.8 KB
+[09:34:55] [ok] Index HTML pipeline complete
+[09:34:56] [log] Rewrote URLs in 34 JS/CSS files
+[09:34:56] [ok] Sub-pages linked to local assets: 15/15
+[09:34:56] [warn] Rewrite pattern matched nothing: /\(function\(\)\{[\w$]+&&[\w$]+\(\(\)=>\{[\s\S]{0,200}?__framer-badge-container[\s\S]{0,300}?\}\)\}\)\(\)/g
+[09:34:56] [ok] Captured asset URLs rewritten to local paths
+[09:34:59] [ok] Formatted 67/67 JS/MJS files
+[09:34:59] [log] Writing index.html (231.7 KB)...
+[09:34:59] [ok] index.html written
+[09:34:59] [log] serve.js written
+[09:34:59] [log] package.json written for serve.js
+[09:34:59] [warn] 1 asset(s) could not be saved. See export-report.json.
+[09:34:59] [ok] Output build complete
+[09:34:59] [ok] Export complete!
