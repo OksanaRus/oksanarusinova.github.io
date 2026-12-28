@@ -1,0 +1,24 @@
+import { b as l } from "./chunk-4JY5UMT2.mjs";
+var m = { json: !0, escape: !0, raw: !0, unsafeRaw: !0 };
+function p(e) {
+  return e in m;
+}
+function u(e, a) {
+  let [r, ...n] = e.split("|");
+  l(r !== void 0, "`split` always returns at least one element");
+  let t = new Set();
+  a && t.add(a);
+  for (let s of n) {
+    let i = s.trim();
+    p(i) && t.add(i);
+  }
+  return [r.trim(), t];
+}
+function f() {
+  return /\{\{([^{}]+)\}\}/gu;
+}
+function T() {
+  return /\{\{([^\s}]+)\|?/gu;
+}
+export { u as a, f as b, T as c };
+//# sourceMappingURL=https://app.framerstatic.com/chunk-OLCTKSBQ.mjs.map
